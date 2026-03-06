@@ -1,0 +1,26 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
+
+
+body{
+    background-color: #578a5d;
+    color: #ffffff;
+    font-size: 4,2rem;
+    font-family: "Roboto Flex", sans-serif;
+    text-align: center;
+    margin-top: 4rem;
+    margin-left: 2rem;
+}
+
+.diamante img{
+    width: 390px;
+    height: 180px;
+    background-color: #578a5d;
+    border: 8px, #8bbd91, solid;
+    border-radius: 24px;
+}
+
+.exemplo img{
+    width: 414px;
+    height: 896px;
+}
